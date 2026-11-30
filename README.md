@@ -38,7 +38,7 @@ neuroTemprano-app-movil/
   scripts/                  ← preparar / API / Flutter
   api/                      ← NestJS
   mobile/                   ← Flutter
-  docs/                     ← informe DOCX + capturas
+  docs/                     ← informe DOCX
 ```
 
 ## Informe
