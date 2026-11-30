@@ -1,0 +1,30 @@
+NEUROTEMPRANO MOBILE — ENTREGA PARA EL PROFESOR
+================================================
+
+Estudiante: Heriberto Leyva Castelo (M19330597)
+Materia: Desarrollo de Aplicaciones Móviles
+ITH · Periodo 2026-2
+
+Repositorio GitHub:
+https://github.com/HLeyvaC/neuroTemprano-app-movil
+
+Clonar:
+  git clone https://github.com/HLeyvaC/neuroTemprano-app-movil.git
+  cd neuroTemprano-app-movil
+
+1) Abrir INSTRUCTIVO-PROFESOR.md (instrucciones completas).
+
+2) En PowerShell, desde ESTA carpeta:
+
+   .\scripts\01-preparar.ps1
+   .\scripts\02-iniciar-api.ps1
+   .\scripts\03-iniciar-mobile.ps1
+
+3) Cuenta de prueba:
+   doctor@neurotemprano.demo
+   DoctorDemo123!
+
+4) Informe:
+   docs\INFORME-APP-MOVIL-FLUTTER.docx
+
+Nota: api\.env no va en el repo; se crea al preparar desde api\.env.example.

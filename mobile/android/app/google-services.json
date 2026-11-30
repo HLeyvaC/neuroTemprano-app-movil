@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "665262686349",
+    "project_id": "neurotemprano-mobile",
+    "storage_bucket": "neurotemprano-mobile.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:665262686349:android:5aeb88fa40734d525062c4",
+        "android_client_info": {
+          "package_name": "mx.tesis.neurotemprano.neurotemprano_mobile"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCc0nofoqSPHVWn7tNS3KFXyGNTLctlNQs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
