@@ -240,7 +240,6 @@ Cuenta de prueba: `doctor@neurotemprano.demo` / `DoctorDemo123!`
 
 Se entregó una aplicación Flutter alineada con el prototipo de tesis NeuroTemprano, que reutiliza la autenticación y los pacientes del backend NestJS/PostgreSQL. Cumple los criterios de la materia en interfaces, captura heterogénea de datos, navegación multipantalla, gestión de estado con Provider, persistencia local y remota, página Acerca de… y un servicio en la nube (Firebase Firestore) separado del expediente clínico.
 
-Trabajo futuro: configurar Firebase del estudiante en el proyecto de entrega, completar metadatos académicos en `project_info.dart`, adjuntar el archivo Figma y las capturas finales, y —si el profesor lo requiere— ampliar la bitácora en la nube o añadir mapas.
 
 ---
 
@@ -266,11 +265,4 @@ Trabajo futuro: configurar Firebase del estudiante en el proyecto de entrega, co
 | Persistencia local y/o remota | SharedPreferences + NestJS/PostgreSQL |
 | Servicio en la nube | Firebase Firestore |
 
-### Anexo B — Checklist antes de imprimir / PDF
 
-- [ ] Logos en portada  
-- [ ] Datos de materia, profesor y estudiante  
-- [ ] URL de Figma  
-- [ ] Capturas del manual insertadas  
-- [ ] Firebase configurado o justificado en Acerca de…  
-- [ ] Exportar este Markdown a PDF/Word si lo pide el profesor  

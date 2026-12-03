@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:provider/provider.dart';
 
+import '../../core/auth/auth_controller.dart';
 import '../../core/cloud/cloud_activity_service.dart';
 import '../../core/config/project_info.dart';
 import '../../core/storage/local_prefs.dart';
@@ -18,10 +19,13 @@ class _AboutScreenState extends State<AboutScreen> {
   @override
   void initState() {
     super.initState();
+    final actorRole = context.read<AuthController>().user?.role;
     WidgetsBinding.instance.addPostFrameCallback((_) {
+      if (!mounted) return;
       context.read<CloudActivityService>().logEvent(
         event: 'open_about',
         screen: 'about',
+        actorRole: actorRole,
       );
     });
   }

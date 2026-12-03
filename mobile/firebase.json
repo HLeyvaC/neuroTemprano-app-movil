@@ -1,1 +1,21 @@
-{"flutter":{"platforms":{"android":{"default":{"projectId":"neurotemprano-mobile","appId":"1:665262686349:android:5aeb88fa40734d525062c4","fileOutput":"android/app/google-services.json"}},"dart":{"lib/firebase_options.dart":{"projectId":"neurotemprano-mobile","configurations":{"android":"1:665262686349:android:5aeb88fa40734d525062c4"}}}}}}
+{
+  "flutter": {
+    "platforms": {
+      "android": {
+        "default": {
+          "projectId": "neurotemprano-mobile",
+          "appId": "1:665262686349:android:5aeb88fa40734d525062c4",
+          "fileOutput": "android/app/google-services.json"
+        }
+      },
+      "dart": {
+        "lib/firebase_options.dart": {
+          "projectId": "neurotemprano-mobile",
+          "configurations": {
+            "android": "1:665262686349:android:5aeb88fa40734d525062c4"
+          }
+        }
+      }
+    }
+  }
+}

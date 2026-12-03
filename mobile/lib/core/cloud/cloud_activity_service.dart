@@ -5,8 +5,6 @@ import 'package:flutter/foundation.dart';
 import '../../firebase_options.dart';
 import '../config/firebase_options_stub.dart';
 
-/// Servicio en la nube (Firebase Firestore) para bitácora de uso de demostración.
-/// No envía datos clínicos ni contraseñas. Si Firebase no está configurado, queda inactivo.
 class CloudActivityService extends ChangeNotifier {
   bool _ready = false;
   String? _lastError;
@@ -17,7 +15,6 @@ class CloudActivityService extends ChangeNotifier {
   Future<void> initialize() async {
     try {
       if (Firebase.apps.isEmpty) {
-        // Preferir --dart-define; si no hay, usar opciones de FlutterFire.
         final options = FirebaseOptionsStub.isConfigured
             ? FirebaseOptionsStub.currentPlatform
             : DefaultFirebaseOptions.currentPlatform;
